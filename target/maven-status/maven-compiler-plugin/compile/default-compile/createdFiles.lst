@@ -1,0 +1,5 @@
+BBDD\Alumno.class
+BBDD\DAOAlumno.class
+com\mycompany\alumnos\Alumnos.class
+BBDD\Conexion.class
+BBDD\FachadaBBDD.class
